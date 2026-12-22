@@ -1,0 +1,8 @@
+receipt_id,field,expected,extracted,cause
+X00016469612,vendor,BOOK TA .K (TAMAN DAYA) SDN BHD,BOOK TALK (TAMAN DAYA) SDN BHD,spelling_difference
+X51005447839,vendor,RESTAURANT JIAWEI JIAWEI HOUSE,RESTAURANT JIAWEI,wrong_field_picked
+X51005568900,vendor,MR. D.I.Y. SDN BHD,MR. D.I.Y. SDN BHD (CHERAS LEISURE MALL),wrong_field_picked
+X51005711456,vendor,MIZU MENTAI SDN. BHD.,"SUSHI MENTAI - MAHKOTA CHERAS
+MIZU MENTAI SDN. BHD. (1248446-V)",wrong_field_picked
+X510057639401,vendor,ELITETRAX MARKETING SDN BHD,Harvey Norman M'sia Paradigm Mall,wrong_field_picked
+X51006857660,vendor,BECON STATIONER BECON ENTERPRISE SDN BHD,Becon Enterprise Sdn Bhd (82256-V),wrong_field_picked

@@ -1,0 +1,13 @@
+Accuracy on 30 receipts (mode counter above governs the claim):
+  vendor: 80.0% (24/30)
+  date: 100.0% (30/30)
+  total: 100.0% (30/30)
+  all three fields correct: 80.0% (24/30)
+
+Failures (open the image to confirm the cause):
+  X00016469612 vendor: expected 'BOOK TA .K (TAMAN DAYA) SDN BHD' got 'BOOK TALK (TAMAN DAYA) SDN BHD' [spelling_difference]
+  X51005447839 vendor: expected 'RESTAURANT JIAWEI JIAWEI HOUSE' got 'RESTAURANT JIAWEI' [wrong_field_picked]
+  X51005568900 vendor: expected 'MR. D.I.Y. SDN BHD' got 'MR. D.I.Y. SDN BHD (CHERAS LEISURE MALL)' [wrong_field_picked]
+  X51005711456 vendor: expected 'MIZU MENTAI SDN. BHD.' got 'SUSHI MENTAI - MAHKOTA CHERAS\nMIZU MENTAI SDN. BHD. (1248446-V)' [wrong_field_picked]
+  X510057639401 vendor: expected 'ELITETRAX MARKETING SDN BHD' got "Harvey Norman M'sia Paradigm Mall" [wrong_field_picked]
+  X51006857660 vendor: expected 'BECON STATIONER BECON ENTERPRISE SDN BHD' got 'Becon Enterprise Sdn Bhd (82256-V)' [wrong_field_picked]
